@@ -1,0 +1,240 @@
+╔════════════════════════════════════════════════════════════════╗
+║          JAWAZE MILYONI - GAME PACKAGE FOR UPLOAD              ║
+║                    جوایز میلیونی - پروژه کامل                   ║
+╚════════════════════════════════════════════════════════════════╝
+
+📦 PACKAGE CONTENTS:
+─────────────────────────────────────────────────────────────────
+
+1. hads_project/              → Flutter Mobile App
+   ├── lib/                   → Dart source code
+   ├── assets/images/         → 172 quiz images (WebP)
+   ├── assets/ui/             → 6 UI background images
+   ├── assets/data/           → 132 questions JSON
+   ├── pubspec.yaml           → Dependencies
+   └── ...
+
+2. backend/                   → Node.js/Express Server
+   ├── routes/                → 20 API endpoints
+   ├── services/              → Anti-cheat, Leaderboard
+   ├── jobs/                  → Daily reset scheduler
+   ├── migrations/            → Database schema
+   ├── package.json           → Node dependencies
+   ├── server.js              → Main server file
+   └── ...
+
+3. deploy-master.sh           → Deployment script
+
+4. Documentation (.md files)  → Setup guides
+
+─────────────────────────────────────────────────────────────────
+
+🚀 QUICK START:
+─────────────────────────────────────────────────────────────────
+
+STEP 1: Extract this ZIP file
+STEP 2: Read one of these files first:
+        - VPS_START_HERE_FA.md (Persian, for VPS deployment)
+        - QUICK_DEPLOY_REFERENCE.md (Quick overview)
+        - README_GAME.md (Basic info)
+
+STEP 3: Choose your deployment:
+        A) Firebase Backend (easiest)
+        B) VPS + PostgreSQL (recommended for production)
+
+STEP 4: Follow the deployment guide
+
+─────────────────────────────────────────────────────────────────
+
+📱 FLUTTER APP:
+─────────────────────────────────────────────────────────────────
+
+Requirements:
+- Flutter SDK 3.0+
+- Dart SDK
+- Android SDK or iOS SDK
+
+Build:
+$ cd hads_project
+$ flutter pub get
+$ flutter build apk        (for Android)
+$ flutter build ios        (for iOS)
+
+For Myket Distribution:
+- Build signed APK
+- Upload to Myket console
+- Wait for approval
+
+─────────────────────────────────────────────────────────────────
+
+🖥️  BACKEND SERVER:
+─────────────────────────────────────────────────────────────────
+
+Requirements:
+- Node.js 16+
+- npm or yarn
+- Firebase account (or PostgreSQL)
+- Redis (optional, for caching)
+
+Setup:
+$ cd backend
+$ npm install
+$ cp .env.example .env
+$ Edit .env with your credentials
+
+Run Locally:
+$ npm run dev        (development)
+$ npm start          (production)
+
+Run Tests:
+$ npm test
+
+─────────────────────────────────────────────────────────────────
+
+📋 KEY FEATURES:
+─────────────────────────────────────────────────────────────────
+
+✅ 132 questions
+✅ 172 quiz images
+✅ 6 UI background images
+✅ 7-layer anti-cheat system
+✅ Daily leaderboard reset
+✅ 3 daily winners
+✅ Myket IAP integration
+✅ RTL support (Persian)
+✅ Dark Blue + Gold theme
+✅ 150+ backend tests
+
+─────────────────────────────────────────────────────────────────
+
+🔑 IMPORTANT FILES:
+─────────────────────────────────────────────────────────────────
+
+Backend Config:
+- backend/.env.example → Copy to .env, fill your values
+- backend/.env.production → Production environment
+
+Flutter Config:
+- hads_project/pubspec.yaml → Dependencies
+- hads_project/lib/main.dart → App entry point
+
+─────────────────────────────────────────────────────────────────
+
+⚠️  BEFORE DEPLOYMENT:
+─────────────────────────────────────────────────────────────────
+
+1. Update backend/.env with real credentials
+2. Set correct Firebase project ID or PostgreSQL connection
+3. Update API URLs in Flutter app
+4. Test locally before deploying
+5. Set up SSL certificate for backend
+6. Configure Myket IAP credentials
+7. Review SECURITY.md for best practices
+
+─────────────────────────────────────────────────────────────────
+
+📚 DOCUMENTATION:
+─────────────────────────────────────────────────────────────────
+
+Setup & Deployment:
+- VPS_START_HERE_FA.md (Persian, recommended first)
+- DEPLOYMENT_GUIDE.md
+- VPS_DEPLOYMENT_GUIDE_FA.md
+- QUICK_DEPLOY_REFERENCE.md
+
+Technical:
+- DEVELOPER_HANDOFF.md
+- FLUTTER_VPS_INTEGRATION.md
+- INTEGRATION_CHECKLIST_FA.md
+
+API Reference:
+- backend/README.md
+- backend/API_EXAMPLES.md
+- backend/DATABASE.md
+- backend/SECURITY.md
+
+─────────────────────────────────────────────────────────────────
+
+🛠️  TOOLS NEEDED:
+─────────────────────────────────────────────────────────────────
+
+Development:
+- VS Code or Android Studio
+- Flutter SDK
+- Node.js + npm
+- Git
+
+Deployment:
+- SSH access to VPS (if using VPS)
+- Firebase account (if using Firebase)
+- PostgreSQL client (if using PostgreSQL)
+- PM2 or similar process manager
+
+Monitoring:
+- Nginx (web server)
+- SSL certificate (Let's Encrypt)
+- Health check script included
+
+─────────────────────────────────────────────────────────────────
+
+🤔 TROUBLESHOOTING:
+─────────────────────────────────────────────────────────────────
+
+If Flutter build fails:
+$ flutter clean
+$ flutter pub get
+$ flutter pub upgrade
+
+If backend won't start:
+$ npm install
+$ Check .env file for correct values
+$ Check database connection
+$ Check ports (default: 5000)
+
+If tests fail:
+$ npm test
+$ Check database setup
+$ Check Redis connection (if using)
+
+─────────────────────────────────────────────────────────────────
+
+📞 SUPPORT:
+─────────────────────────────────────────────────────────────────
+
+For issues, check:
+1. The relevant .md file in docs/
+2. Backend README and API docs
+3. Flutter pubspec.yaml for dependencies
+4. .env configuration
+
+─────────────────────────────────────────────────────────────────
+
+📊 PACKAGE SIZE:
+─────────────────────────────────────────────────────────────────
+
+Total: ~43 MB
+- hads_project/: ~28 MB (images + app)
+- backend/: ~15 MB (node_modules excluded)
+
+Suitable for website upload ✅
+
+─────────────────────────────────────────────────────────────────
+
+✨ RECOMMENDED READING ORDER:
+─────────────────────────────────────────────────────────────────
+
+1. This file (START_HERE.txt)
+2. VPS_START_HERE_FA.md (if deploying on VPS)
+3. QUICK_DEPLOY_REFERENCE.md (overview)
+4. DEPLOYMENT_GUIDE.md (detailed steps)
+5. backend/README.md (backend details)
+6. hads_project/pubspec.yaml (dependencies)
+
+─────────────────────────────────────────────────────────────────
+
+VERSION: 1.0
+CREATED: December 4, 2026
+STATUS: Ready for deployment
+LANGUAGE: Persian/English mixed
+
+═════════════════════════════════════════════════════════════════
