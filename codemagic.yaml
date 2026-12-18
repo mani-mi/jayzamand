@@ -7,11 +7,9 @@ workflows:
     scripts:
       - name: Get dependencies
         script: |
-          cd GAME_UPLOAD/hads_project
           flutter pub get
       - name: Build debug APK
         script: |
-          cd GAME_UPLOAD/hads_project
           flutter build apk --debug
     artifacts:
-      - GAME_UPLOAD/hads_project/build/**/outputs/**/*.apk
+      - build/**/outputs/**/*.apk
